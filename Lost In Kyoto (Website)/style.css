@@ -1,0 +1,424 @@
+/* Reset and base font style */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Importing fonts */
+@font-face {
+    font-family: Quicksand-Regular;
+    src: url("font/Quicksand-Regular.ttf");
+}
+@font-face {
+    font-family: Pacifico-Regular;
+    src: url("font/Pacifico-Regular.ttf");
+}
+
+/* Hover transform effect on hero images */
+.hero-images .grid-items img:hover {
+    transform: translateZ(100px) scale(1.05) rotateY(10deg);
+}
+
+/* transform on images */
+.hero-images .grid-items img {
+    transition: transform 0.5s ease;
+    transform: translateZ(100px);
+}
+
+/* Navigation bar */
+nav {
+  
+  background-color: #0f1903;
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 2rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navigation list */
+ul {
+  display: flex;
+  flex-direction: row;
+  gap: 5rem;
+  font-size: 20px;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation links */
+a {
+  text-decoration: none;
+  color: aliceblue;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+a:hover {
+  color: #65e4a3;
+  transform: translateY(-2px);
+}
+
+/* Login button */
+.button {
+  padding: 5px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+  background-color:#53c98b aquamarine;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+  background-color: aquamarine;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  color: #0f1903;
+}
+
+/* About section */
+.about{
+    font-family:Pacifico-Regular;
+    background-color: #0f1903;
+    color: aliceblue;
+    height: 350px ;
+    padding: 1rem 6rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Heading style */
+h1{
+  font-family:Pacifico-Regular;
+  font-size: 3rem;
+}
+
+/* Paragraph style */
+p{
+    
+    opacity: 0.5;
+}
+
+
+/* Hero image grid layout */
+.grid-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 300px 300px;
+    gap: 2rem;
+    position: absolute;
+    top: 450px;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Make second image span two rows */
+.grid-items > :nth-child(2) {
+    grid-row: span 2;
+}
+
+/* Center hero image container */
+.hero-images {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Our destination section */
+.destination{
+    margin-top: 600px;
+    padding: 0 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Generic button style */
+button {
+  background-color: #65e4a3;
+  color: #fff;
+  padding: 15px 50px;
+  border: none;
+  border-radius: 100px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #1bc305;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* New button variant */
+.button-new{
+    background-color:#65e4a3;
+    border-color: black;
+}
+
+/* Our numbers section */
+.our_numbers{
+    background-color:#0f1903;
+    color: aliceblue;
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 5rem;
+    gap: 2rem;
+}
+
+/* Data container inside numbers section */
+.data{
+    display: flex;
+    flex-direction: row;
+    gap: 15rem;
+    margin-top: 3rem;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+/* Highlighted child */
+.child-1{
+    color: #65e4a3;
+}
+
+/* Kyoto's Timeless */
+.Timeless{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    align-items: center;
+}
+
+/* Transform each kyoto area */
+.Timeless .Area-card img {
+    transition: transform 0.6s ease;
+    transform: translateZ(100px);
+}
+
+/* Hover effect on kyoto area */
+.Timeless .Area-card img:hover {
+    transform: translateZ(100px) scale(1.05) rotateY(10deg);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Team image wrapper */
+.Area-images{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3rem;
+}
+
+/* Centered paragraph style */
+.p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* Kyoto's Timeless Treasures */
+.culutural{
+    background-color: #0f1903;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 5rem;
+}
+
+/* Image card rows */
+.image-card1,
+.image-card2,
+.image-card3{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+
+/* Parent section style */
+.parents{
+    padding: 2rem 2rem;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    background-color: #233e50;
+    border-radius: 20px;
+}
+/* contact form */
+
+.contact-section {
+  background: #0a1300; /* dark green background */
+  padding: 50px 20px;
+}
+
+.contact-box {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.contact-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.contact-box form input,
+.contact-box form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-box form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #65e4a3;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-box form button:hover {
+  background:#1bc305;
+}
+/* footer */
+.footer {
+    background-color: #f8f9fa;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-top: 2px solid #ccc;
+}
+
+.footer .logo {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer .footer-para {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+}
+
+.footer .pages {
+    flex: 3;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer .pages > div {
+    min-width: 160px;
+    margin-bottom: 20px;
+}
+
+.footer h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.footer p {
+    margin: 5px 0;
+    color: #555;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 768px) {
+    .grid-items {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        width: 90%;
+        position: static;
+        top: auto;
+    }
+
+    .grid-items > :nth-child(2) {
+        grid-row: auto;
+    }
+
+    .hero-images {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .grid-items img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Responsive styles for screens under 768px */
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  nav ul li,
+  .button {
+    width: 100%;
+    text-align: left;
+  }
+
+  .hero-images .grid-items,
+  .team-images,
+  .cards,
+  .data {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-card,
+  .data-child,
+  .image-card1,
+  .image-card2,
+  .image-card3 {
+    width: 100%;
+    max-width: 90%;
+  }
+
+   
+  .footer .pages {
+    flex-direction: column;
+    align-items: center;
+  }
+}
